@@ -4,9 +4,6 @@ This ordering system is made using **Spring Boot 2.4** and other technologies us
 
 In developing this application I used Eclipse IDE Version: 2019-09 R (4.13.0). For the database I used an in memory database like h2 database so that no need to install or configure a new database when running this example. This database approach is frequently used in doing some test cases.
 
-### Sample screenshots for ordering system
-
-
 # Instructions
 
 1. Install a Maven 3.0 and above
@@ -17,6 +14,13 @@ In developing this application I used Eclipse IDE Version: 2019-09 R (4.13.0). F
 6. Run "_mvn clean compile install_".
 7. Run project as Java Application.
 
+# Stopping the Spring Application in Process
+
+1. Open cmd in windows.
+2. Type command _**netstat -ano | find "8090"**_
+3. Type command _**taskkill /f /pid <PID>**_
+
 # Test Cases
+1. Wrong Url Mapping
 
 
